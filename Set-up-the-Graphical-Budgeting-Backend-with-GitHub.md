@@ -89,7 +89,7 @@ Access to the Graphical Budgeting Repository on the GitHub, select the Code tab 
 
 ### 8-1. Extract the downloaded zip file. you will see the following files and directories:
 
-![](https://github.com/graphicalbudgeting/backend-config-wiki-resources/blob/3e7c81a188bcced2027d6acf52cfce9fff33d5b3/resources/gbappdir.png)
+![](https://github.com/graphicalbudgeting/backend-config-wiki-resources/blob/ad7aca8d36cd2dad9ce94e22f5703644d07f63e9/resources/gbappdir.png)
 
 ### 8-2. Replace the root directory name, "gbapp", with the directory except for the / you set in the GitHub deployment configuration at step 3.
 
@@ -99,7 +99,7 @@ Access to the Graphical Budgeting Repository on the GitHub, select the Code tab 
 
 ### 8-4. Place them under the directory set as Local Path when cloning your repository.
 
-![](https://github.com/graphicalbudgeting/backend-config-wiki-resources/blob/d48359205735fb37c120e5bc4b85780e794329f8/resources/localpathdir.png)
+![](https://github.com/graphicalbudgeting/backend-config-wiki-resources/blob/9ec90aa45921549aa5b5d0fb346f301ab3acf3f2/resources/localpathdir.png)
 
 ## 9. Commit changes and push them to GitHub
 
@@ -128,3 +128,19 @@ Normally, users will sign up on the Login screen, but since you have permission 
 <https://docs.mongodb.com/realm/users/create/>
 
 :information_source: Be sure to log in to the app immediately after creating a user, so you will be registered as a system administrator.
+
+## 12. User account settings for users other than the system administrator
+
+In Graphical Budgeting, there are User Accounts for logging into MongoDB Cloud and App User Settings for managing access to functions and data in the app.
+
+As described in the previous section, the system administrator creates a user account in the Realm UI of MongoDB Cloud and create the App User Settings by logging in.
+
+Users other than the system administrator will sign up on the login screen to create their own MongoDB accounts, but the App User Settings must be created by the system administrator.
+
+Other Settings > App User Settings
+
+Subscription is required to set App User Settings.
+
+Other Settings > Subscription Management
+
+That's it, you are all set. Tell the users your App ID. Let's get started.
