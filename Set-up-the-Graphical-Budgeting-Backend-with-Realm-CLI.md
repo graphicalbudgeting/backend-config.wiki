@@ -35,7 +35,7 @@ Realm App Configuration is provided by Graphical Budgeting, but realm_config.jso
 
 <https://docs.mongodb.com/realm/deploy/export-realm-app/>
 
-## 5. Download Application Configuration For Graphical Budgeting
+## 5. Download Realm App Configuration For Graphical Budgeting
 
 Of course, you can run the git clone command or use GitHub Desktop, we'll simply download it from GitHub to avoid confusion.
 Access to the Graphical Budgeting Repository on the GitHub, select the Code tab and click the Code button. Then you can see Download Zip and click it.
@@ -48,7 +48,7 @@ Access to the Graphical Budgeting Repository on the GitHub, select the Code tab 
 
 Extract the downloaded zip file and place them in the directory of your choice. Then, replace the realm_config.json with your realm_config.json.
 
-![](https://github.com/graphicalbudgeting/backend-config-wiki-resources/blob/3e7c81a188bcced2027d6acf52cfce9fff33d5b3/resources/gbappdir.png)
+![](https://github.com/graphicalbudgeting/backend-config-wiki-resources/blob/ad7aca8d36cd2dad9ce94e22f5703644d07f63e9/resources/gbappdir.png)
 
 ## 7. Deploy Realm App for Graphical Budgeting
 
@@ -91,3 +91,19 @@ Normally, users will sign up on the Login screen, but since you have permission 
 <https://docs.mongodb.com/realm/users/create/>
 
 :information_source: Be sure to log in to the app immediately after creating a user, so you will be registered as a system administrator.
+
+## 10. User Account and App User settings for users other than the system administrator
+
+In Graphical Budgeting, there are User Account for logging into MongoDB Cloud and App User Settings for managing access to functions and data in the app.
+
+As described in the previous section, the system administrator creates a user account in the Realm UI of MongoDB Cloud and create the App User Settings by logging in.
+
+Users other than the system administrator will sign up on the login screen to create their own MongoDB accounts, but the App User Settings must be created by the system administrator.
+
+Other Settings > App User Settings
+
+Subscription is required to set App User Settings.
+
+Other Settings > Subscription Management
+
+That's it, you are all set. Tell the users your App ID. Let's get started.
